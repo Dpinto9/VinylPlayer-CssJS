@@ -27,7 +27,7 @@ const playButton = document.querySelector('.btn');
 const slider = document.querySelector('.slider');
 const scratchSound = new Audio('Sounds/scratch.mp3');
 const timeDisplay = document.querySelector('.extras .time');
-const playSound = new Audio('sounds/start.mp3');
+const playSound = new Audio('Sounds/start.mp3');
 
 
 // Loading alert element
@@ -229,7 +229,7 @@ function formatTime(seconds) {
 // Function to handle play/pause
 function togglePlay() {
     if (state === false) {
-        playPartialSound('sounds/start.mp3', 3);
+        playPartialSound('Sounds/start.mp3', 3);
         record.classList.add("on");
         toneArm.classList.add("play");
         audioElement.play();
